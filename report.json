@@ -1,0 +1,243 @@
+{
+    "analysis": {
+        "source_file": "DNS filter.pcapng",
+        "analysis_date": "2026-12-20T20:47:40.959965+00:00",
+        "total_events": 1952,
+        "unique_source_ips": 31,
+        "median_activity": 2
+    },
+    "network_activity": [
+        {
+            "ip": "192.168.31.146",
+            "events": 1851
+        },
+        {
+            "ip": "104.18.21.213",
+            "events": 53
+        },
+        {
+            "ip": "90.156.233.120",
+            "events": 4
+        },
+        {
+            "ip": "34.107.243.93",
+            "events": 3
+        },
+        {
+            "ip": "4.207.247.137",
+            "events": 2
+        },
+        {
+            "ip": "212.92.101.153",
+            "events": 2
+        },
+        {
+            "ip": "212.41.30.69",
+            "events": 2
+        },
+        {
+            "ip": "193.3.184.76",
+            "events": 2
+        },
+        {
+            "ip": "195.209.109.152",
+            "events": 2
+        },
+        {
+            "ip": "94.139.250.249",
+            "events": 2
+        },
+        {
+            "ip": "94.139.250.248",
+            "events": 2
+        },
+        {
+            "ip": "89.248.193.53",
+            "events": 2
+        },
+        {
+            "ip": "31.184.215.7",
+            "events": 2
+        },
+        {
+            "ip": "84.252.130.113",
+            "events": 2
+        },
+        {
+            "ip": "37.0.127.199",
+            "events": 2
+        },
+        {
+            "ip": "88.212.252.206",
+            "events": 2
+        },
+        {
+            "ip": "195.209.109.117",
+            "events": 2
+        },
+        {
+            "ip": "94.26.229.53",
+            "events": 1
+        },
+        {
+            "ip": "178.72.145.150",
+            "events": 1
+        },
+        {
+            "ip": "93.158.134.90",
+            "events": 1
+        },
+        {
+            "ip": "213.180.193.90",
+            "events": 1
+        },
+        {
+            "ip": "88.212.252.22",
+            "events": 1
+        },
+        {
+            "ip": "45.138.161.90",
+            "events": 1
+        },
+        {
+            "ip": "193.3.184.133",
+            "events": 1
+        },
+        {
+            "ip": "34.1.247.177",
+            "events": 1
+        },
+        {
+            "ip": "45.138.161.85",
+            "events": 1
+        },
+        {
+            "ip": "37.0.127.202",
+            "events": 1
+        },
+        {
+            "ip": "37.0.127.203",
+            "events": 1
+        },
+        {
+            "ip": "88.212.252.207",
+            "events": 1
+        },
+        {
+            "ip": "5.188.119.22",
+            "events": 1
+        },
+        {
+            "ip": "185.137.233.102",
+            "events": 1
+        }
+    ],
+    "dns_analysis": {
+        "total_dns_events": 108,
+        "unique_domains": 54,
+        "top_domains": [
+            {
+                "domain": "137.247.207.4.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "146.31.168.192.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "250.255.255.239.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "1.31.168.192.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "99.167.154.149.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "53.229.26.94.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "4.41.64.172.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "150.145.72.178.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "69.30.41.212.in-addr.arpa",
+                "requests": 2
+            },
+            {
+                "domain": "153.101.92.212.in-addr.arpa",
+                "requests": 2
+            }
+        ]
+    },
+    "virustotal": [
+        {
+            "ip": "104.18.21.213",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 55,
+            "undetected": 37
+        },
+        {
+            "ip": "104.18.39.21",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 55,
+            "undetected": 37
+        },
+        {
+            "ip": "142.251.151.120",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 54,
+            "undetected": 38
+        },
+        {
+            "ip": "142.251.152.120",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 54,
+            "undetected": 38
+        },
+        {
+            "ip": "142.251.155.120",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 55,
+            "undetected": 37
+        }
+    ],
+    "soc": {
+        "deviation_factor": 10,
+        "alerts_count": 2,
+        "alerts": [
+            {
+                "ip": "192.168.31.146",
+                "events_count": 1851,
+                "median_activity": 2,
+                "deviation": 925.5,
+                "message": "Обнаружена повышенная сетевая активность",
+                "virustotal": null
+            },
+            {
+                "ip": "104.18.21.213",
+                "events_count": 53,
+                "median_activity": 2,
+                "deviation": 26.5,
+                "message": "Обнаружена повышенная сетевая активность",
+                "virustotal": {
+                    "malicious": 0,
+                    "suspicious": 0
+                }
+            }
+        ]
+    }
+}
